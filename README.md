@@ -1,0 +1,1 @@
+Queen Bee Detection System leveraging machine learning and deep learning models to accurately and efficiently identify the presence of queen bees in a hive. The system works on image as well as video datasets for real-time detection. 
